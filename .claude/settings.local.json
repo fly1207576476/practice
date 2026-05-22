@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"C:/Users/wangchenyu/Desktop/fpgaPro/01_led/rtl/\")",
+      "Read(//c/Users/wangchenyu/Desktop/fpgaPro/01_led/rtl/**)",
+      "Bash(ls -la \"C:/Users/wangchenyu/Desktop/fpgaPro/01_led/\")",
+      "Read(//c/Users/wangchenyu/Desktop/fpgaPro/01_led/**)"
+    ]
+  }
+}

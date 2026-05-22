@@ -1,0 +1,106 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2024.1 2024.02, Feb  1 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/wangchenyu/Desktop/all/practice/jicheng
+T_opt
+!s110 1779456540
+V;6f;UdOFl>[7O1eFhfJ9;0
+04 4 4 work test fast 0
+=1-1c8341cc1faa-6a105a1c-175-15940
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work practice
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2024.1;79
+Xstudent_sv_unit
+Z3 2C:/Users/wangchenyu/Desktop/all/practice/jicheng\student.sv|C:/Users/wangchenyu/Desktop/all/practice/jicheng\test.sv
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z5 !s110 1779456537
+Vk6ZmU^j5_YRF4H?Qj3VM:2
+r1
+!s85 0
+!i10b 1
+!s100 _zDWVjgTdkoL<zC8f?U0P3
+Ik6ZmU^j5_YRF4H?Qj3VM:2
+!i103 1
+S1
+R1
+w1779456361
+8C:/Users/wangchenyu/Desktop/all/practice/jicheng\student.sv
+FC:/Users/wangchenyu/Desktop/all/practice/jicheng\student.sv
+!i122 0
+Z6 L0 2 0
+Z7 OL;L;2024.1;79
+31
+Z8 !s108 1779456537.000000
+Z9 !s107 student.sv|C:/Users/wangchenyu/Desktop/all/practice/jicheng\test.sv|C:/Users/wangchenyu/Desktop/all/practice/jicheng\student.sv|
+Z10 !s90 -work|practice|-vopt|-stats=none|C:/Users/wangchenyu/Desktop/all/practice/jicheng\student.sv|C:/Users/wangchenyu/Desktop/all/practice/jicheng\test.sv|
+!i113 0
+Z11 o-work practice -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vtest
+R3
+R4
+DXx4 work 12 test_sv_unit 0 22 FU9C8<KnA]T<X0RiD?5a[1
+R5
+VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+!i10b 1
+!s100 mAEbC_Q273>PJ@MV986`52
+ILBmW_oWbD3N3kh;@Sl2e50
+!s105 test_sv_unit
+S1
+R1
+Z12 w1779456366
+Z13 8C:/Users/wangchenyu/Desktop/all/practice/jicheng\test.sv
+Z14 FC:/Users/wangchenyu/Desktop/all/practice/jicheng\test.sv
+!i122 0
+L0 15 11
+R7
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
+Xtest_sv_unit
+R3
+R4
+R5
+VFU9C8<KnA]T<X0RiD?5a[1
+r1
+!s85 0
+!i10b 1
+!s100 E2DkkzaEFmd7?cIY^EV[z1
+IFU9C8<KnA]T<X0RiD?5a[1
+!i103 1
+S1
+R1
+R12
+R13
+R14
+Fstudent.sv
+!i122 0
+R6
+R7
+31
+R8
+R9
+R10
+!i113 0
+R11
+R2
