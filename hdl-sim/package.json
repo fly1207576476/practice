@@ -1,0 +1,208 @@
+{
+  "name": "hdl-sim",
+  "displayName": "HDL Simulator",
+  "description": "VS Code extension for QuestaSim/ModelSim HDL simulation — compile, simulate, and view waveforms without leaving the editor",
+  "version": "1.0.0",
+  "publisher": "fly1207576476",
+  "engines": {
+    "vscode": ">=1.0.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "HDL Simulator",
+      "properties": {
+        "hdlSim.questasim.path": {
+          "type": "string",
+          "default": "F:\\QuestaSim\\win64",
+          "description": "Path to QuestaSim bin directory (must contain vlib.exe, vlog.exe, vsim.exe)"
+        },
+        "hdlSim.simTime": {
+          "type": "string",
+          "default": "1us",
+          "description": "Default simulation run time"
+        },
+        "hdlSim.topModule": {
+          "type": "string",
+          "default": "",
+          "description": "Manually specify the top-level module name (leave empty for auto-detection)"
+        },
+        "hdlSim.workLib": {
+          "type": "string",
+          "default": "practice",
+          "description": "Work library name for compilation"
+        },
+        "hdlSim.includePatterns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "**/*.sv",
+            "**/*.v",
+            "**/*.svh",
+            "**/*.vh"
+          ],
+          "description": "Glob patterns for finding HDL source files"
+        },
+        "hdlSim.waveRadix": {
+          "type": "string",
+          "enum": [
+            "binary",
+            "hexadecimal",
+            "decimal",
+            "octal",
+            "symbolic",
+            "ascii",
+            "unsigned"
+          ],
+          "default": "binary",
+          "description": "Default radix for waveform display"
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "hdl-sim.simulate",
+        "title": "HDL: Console Simulation",
+        "shortTitle": "$(play-circle)",
+        "icon": "$(play-circle)"
+      },
+      {
+        "command": "hdl-sim.waveform",
+        "title": "HDL: Waveform Simulation",
+        "shortTitle": "$(pulse)",
+        "icon": "$(pulse)"
+      },
+      {
+        "command": "hdl-sim.compile",
+        "title": "HDL: Compile Only",
+        "shortTitle": "$(debug-start)",
+        "icon": "$(debug-start)"
+      },
+      {
+        "command": "hdl-sim.switchSimulator",
+        "title": "HDL: Configure Simulator Path",
+        "shortTitle": "$(circuit-board)",
+        "icon": "$(circuit-board)"
+      },
+      {
+        "command": "hdl-sim.setSimTime",
+        "title": "HDL: Set Simulation Time",
+        "shortTitle": "$(watch)",
+        "icon": "$(watch)"
+      },
+      {
+        "command": "hdl-sim.detectTop",
+        "title": "HDL: Detect Top Module"
+      },
+      {
+        "command": "hdl-sim.openWaveConfig",
+        "title": "HDL: Open Wave Config"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "hdl-sim.simulate",
+        "key": "ctrl+shift+h s",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "hdl-sim.waveform",
+        "key": "ctrl+shift+h w",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "hdl-sim.compile",
+        "key": "ctrl+shift+h c",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "hdl-sim.simulate",
+          "when": "true"
+        },
+        {
+          "command": "hdl-sim.waveform",
+          "when": "true"
+        },
+        {
+          "command": "hdl-sim.compile",
+          "when": "true"
+        },
+        {
+          "command": "hdl-sim.switchSimulator",
+          "when": "true"
+        },
+        {
+          "command": "hdl-sim.setSimTime",
+          "when": "true"
+        },
+        {
+          "command": "hdl-sim.detectTop",
+          "when": "true"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "hdl-sim.switchSimulator",
+          "when": "editorIsOpen",
+          "group": "navigation@1"
+        },
+        {
+          "command": "hdl-sim.setSimTime",
+          "when": "editorIsOpen",
+          "group": "navigation@2"
+        },
+        {
+          "command": "hdl-sim.compile",
+          "when": "editorIsOpen",
+          "group": "navigation@3"
+        },
+        {
+          "command": "hdl-sim.simulate",
+          "when": "editorIsOpen",
+          "group": "navigation@4"
+        },
+        {
+          "command": "hdl-sim.waveform",
+          "when": "editorIsOpen",
+          "group": "navigation@5"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "hdl-sim.simulate",
+          "when": "editorIsOpen",
+          "group": "hdl-sim"
+        },
+        {
+          "command": "hdl-sim.waveform",
+          "when": "editorIsOpen",
+          "group": "hdl-sim"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "tsc -p ./",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "iconv-lite": "^0.6.3"
+  }
+}
